@@ -1,0 +1,63 @@
+......................s................................................. [ 47%]
+........................................................................ [ 94%]
+........./usr/lib/python3.13/collections/__init__.py:450: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fd03421db70>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/collections/__init__.py:450: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fd034130e50>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+                                                                [100%]
+=============================== warnings summary ===============================
+backend/.venv/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /data/workspace/AI-Meets-Aqua-web/backend/.venv/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.5-final-0 ________________
+
+Name                                      Stmts   Miss  Cover   Missing
+-----------------------------------------------------------------------
+backend/app/analysis/detectors.py            75     17    77%   29, 33-34, 44, 51-52, 59, 61, 63, 65, 67, 69, 73, 116, 118, 123, 130
+backend/app/analysis/external.py             53      2    96%   120, 136
+backend/app/analysis/features.py            149      7    95%   15, 17, 55, 59, 80, 147, 251
+backend/app/analysis/pipeline.py             90      4    96%   102-107, 156, 162
+backend/app/analysis/preprocess.py          145      6    96%   41, 65, 79, 137, 147, 170
+backend/app/analysis/quality.py             284     54    81%   19-20, 50, 66, 71-82, 96, 103, 143-144, 163, 180, 188, 190, 198, 212, 261, 303, 307, 320, 353-354, 356-357, 390-397, 406-408, 432-434, 457-459, 461, 463-465
+backend/app/analysis/render.py              204     18    91%   58, 66, 108, 110, 144, 150, 166, 170, 209, 304-324, 355-356, 377-378
+backend/app/analysis/scoring.py             144      3    98%   16, 113, 183
+backend/app/analysis/suggestions.py          84     15    82%   10, 36-37, 43-51, 57, 82, 89
+backend/app/analysis/tracks_baseline.py     497     26    95%   17, 23, 51, 77, 102, 128-129, 148, 223, 427, 433, 450, 459-460, 599, 610-615, 644, 667-668, 700, 740
+backend/app/analysis/tracks_mock.py          68      3    96%   30, 35, 56
+backend/app/analysis/tracks_onnx.py         128     33    74%   67, 107, 158-165, 169-175, 183-199, 222-241
+backend/app/analysis/types.py                19      0   100%
+backend/app/analysis/video_io.py            130     42    68%   24-25, 47-49, 68, 113-116, 119-123, 128-150, 158-168, 171, 175, 185, 188, 212, 216, 231-236
+backend/app/auth.py                          13      1    92%   28
+backend/app/clock.py                          3      0   100%
+backend/app/config.py                        71      2    97%   44-45
+backend/app/db.py                            43      4    91%   36-39
+backend/app/errors.py                        28      1    96%   83
+backend/app/main.py                          64      0   100%
+backend/app/models.py                        87      0   100%
+backend/app/routers/alerts.py                66     18    73%   28, 38, 43, 53-61, 66-72
+backend/app/routers/demo.py                  76      7    91%   57-70
+backend/app/routers/history.py               22      0   100%
+backend/app/routers/insights.py              30      8    73%   22-35, 42
+backend/app/routers/jobs.py                  26      1    96%   39
+backend/app/routers/resources.py            146     23    84%   43, 47-48, 54, 56, 77, 118-119, 173, 179, 184, 214, 225-227, 230, 234, 243, 261-265, 268
+backend/app/routers/results.py              183     24    87%   40, 65, 73, 97, 113-114, 118-122, 143, 147, 149, 154, 159, 181, 216-218, 244, 248, 265, 269, 271, 275
+backend/app/routers/system.py               128     11    91%   37-38, 75-76, 210-212, 247, 278-280
+backend/app/routers/tanks.py                 74     22    70%   50, 56-75, 86, 93, 95
+backend/app/routers/trash.py                 21      2    90%   41-43
+backend/app/routers/videos.py               138     23    83%   50-51, 54, 59, 61, 64, 100-102, 109-111, 118-120, 160-161, 167-168, 173-176
+backend/app/schemas.py                      281      0   100%
+backend/app/services/alerts.py               47      9    81%   15, 18, 30-36
+backend/app/services/insights.py             60     11    82%   20, 47-48, 60-63, 70-73, 82, 84
+backend/app/services/jobs.py                139     24    83%   28, 30, 46-47, 50-55, 88-92, 115, 131-132, 179-180, 192-194, 206-207
+backend/app/services/report_pdf.py          251     20    92%   60, 81-83, 153, 159-160, 165-166, 259-260, 301-318, 350, 466
+backend/app/services/storage.py              56     13    77%   17, 19-23, 46, 49, 58, 61, 73-76
+backend/app/services/trash.py                83      8    90%   35, 48, 57, 59, 113-116
+-----------------------------------------------------------------------
+TOTAL                                      4206    462    89%
+Coverage XML written to file report/evidence/coverage.xml
+152 passed, 1 skipped, 1 warning in 135.35s (0:02:15)

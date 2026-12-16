@@ -1,0 +1,30 @@
+{
+  "fixture": "samples/calm.mp4",
+  "job": {
+    "id": "37c1a86c-ea19-45bf-8553-21ee36a721ab",
+    "video_id": "ae3c48c3-b7b7-41b7-9597-d211b906a1ba",
+    "tank_id": "30f1d436-7c3b-4cca-91dc-0162dc25b2ba",
+    "status": "done",
+    "stage": "done",
+    "progress": 100,
+    "queue_position": 0,
+    "error": null,
+    "analyzer": "baseline",
+    "created_at": "2026-12-16T15:44:03Z",
+    "started_at": "2026-12-16T15:44:03Z",
+    "finished_at": "2026-12-16T15:44:06Z"
+  },
+  "result": {
+    "mode": "baseline",
+    "tank_score": 15,
+    "level": "Normal",
+    "fish_count": 3,
+    "stressed_count": 0,
+    "detector_validation": {
+      "validated_for_footage": false,
+      "status": "not_validated",
+      "message": "Detector has not completed independent end-to-end validation for this footage type",
+      "score_label": "Indicative score"
+    }
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "job_id": "6525485f-f26e-41c3-8862-53dafecd40f1",
+  "mode": "baseline",
+  "tank": {
+    "id": "37024700-dee6-435f-8710-27f7143e1ff3",
+    "name": "STQA Demo Tank",
+    "goldfish_count": 3
+  },
+  "created_at": "2026-12-16T15:40:11Z",
+  "analysis_time_s": 3.65,
+  "video": {
+    "duration_s": 20.0,
+    "fps": 15.0,
+    "width": 640,
+    "height": 360,
+    "view": "side"
+  },
+  "tank_score": 45,
+  "level": "Moderate",
+  "threshold": 35,
+  "fish": [
+    {
+      "id": "Fish_1",
+      "score": 45,
+      "stressed": true,
+      "flags": [
+        "erratic_swimming",
+        "isolation",
+        "surface_gasping"
+      ],
+      "metrics": {
+        "speed_bl_s": 1.6,
+        "direction_change_rate": 1.57,
+        "isolation_ratio": 0.92,
+        "surface_ratio": 1.0,
+        "bottom_ratio": 0.0,
+        "inactivity_ratio": 0.01
+      },
+      "points": [
+        {
+          "flag": "erratic_swimming",
+          "points": 10
+        },
+        {
+          "flag": "isolation",
+          "points": 15
+        },
+        {
+          "flag": "surface_gasping",
+          "points": 20
+        }
+      ],
+      "explanation": "Fish_1 spent 100% of the clip near the surface and exhibited 1.57 sharp turns/s and was isolated 92% of the time.",
+      "timeline": [
+        {
+          "t": 0.0,
+          "score": 45
+        },
+        {
+          "t": 5.0,
+          "score": 35
+        },
+        {
+          "t": 10.0,
+          "score": 45
+        },
+        {
+          "t": 15.0,
+          "score": 45
+        }
+      ],
+      "confidence": 1.0
+    },
+    {
+      "id": "Fish_2",
+      "score": 0,
+      "stressed": false,
+      "flags": [],
+      "metrics": {
+        "speed_bl_s": 0.68,
+        "direction_change_rate": 0.76,
+        "isolation_ratio": 0.2,
+        "surface_ratio": 0.0,
+        "bottom_ratio": 0.01,
+        "inactivity_ratio": 0.17
+      },
+      "points": [],
+      "explanation": "Fish_2 exhibited normal swimming patterns with steady speed of 0.68 BL/s.",
+      "timeline": [
+        {
+          "t": 0.0,
+          "score": 15
+        },
+        {
+          "t": 5.0,
+          "score": 0
+        },
+        {
+          "t": 10.0,
+          "score": 0
+        },
+        {
+          "t": 15.0,
+          "score": 0
+        }
+      ],
+      "confidence": 0.91
+    },
+    {
+      "id": "Fish_3",
+      "score": 0,
+      "stressed": false,
+      "flags": [],
+      "metrics": {
+        "speed_bl_s": 0.61,
+        "direction_change_rate": 0.62,
+        "isolation_ratio": 0.04,
+        "surface_ratio": 0.0,
+        "bottom_ratio": 0.04,
+        "inactivity_ratio": 0.26
+      },
+      "points": [],
+      "explanation": "Fish_3 exhibited normal swimming patterns with steady speed of 0.61 BL/s.",
+      "timeline": [
+        {
+          "t": 0.0,
+          "score": 0
+        },
+        {
+          "t": 5.0,
+          "score": 10
+        },
+        {
+          "t": 10.0,
+          "score": 0
+        },
+        {
+          "t": 15.0,
+          "score": 0
+        }
+      ],
+      "confidence": 0.78
+    }
+  ],
+  "timeline": [
+    {
+      "t": 0.0,
+      "score": 45
+    },
+    {
+      "t": 5.0,
+      "score": 35
+    },
+    {
+      "t": 10.0,
+      "score": 45
+    },
+    {
+      "t": 15.0,
+      "score": 45
+    }
+  ],
+  "key_moments": [
+    {
+      "t": 0.0,
+      "fish": "Fish_1",
+      "behaviour": "elevated_stress",
+      "label": "Fish_1 (Elevated activity)",
+      "frame_url": "/api/v1/results/6525485f-f26e-41c3-8862-53dafecd40f1/frames/kf_01.jpg"
+    },
+    {
+      "t": 2.0,
+      "fish": "Fish_1",
+      "behaviour": "elevated_stress",
+      "label": "Fish_1 (Elevated activity)",
+      "frame_url": "/api/v1/results/6525485f-f26e-41c3-8862-53dafecd40f1/frames/kf_02.jpg"
+    },
+    {
+      "t": 7.6,
+      "fish": "Fish_1",
+      "behaviour": "elevated_stress",
+      "label": "Fish_1 (Elevated activity)",
+      "frame_url": "/api/v1/results/6525485f-f26e-41c3-8862-53dafecd40f1/frames/kf_03.jpg"
+    },
+    {
+      "t": 9.6,
+      "fish": "Fish_1",
+      "behaviour": "elevated_stress",
+      "label": "Fish_1 (Elevated activity)",
+      "frame_url": "/api/v1/results/6525485f-f26e-41c3-8862-53dafecd40f1/frames/kf_04.jpg"
+    },
+    {
+      "t": 11.6,
+      "fish": "Fish_1",
+      "behaviour": "elevated_stress",
+      "label": "Fish_1 (Elevated activity)",
+      "frame_url": "/api/v1/results/6525485f-f26e-41c3-8862-53dafecd40f1/frames/kf_05.jpg"
+    },
+    {
+      "t": 13.6,
+      "fish": "Fish_1",
+      "behaviour": "elevated_stress",
+      "label": "Fish_1 (Elevated activity)",
+      "frame_url": "/api/v1/results/6525485f-f26e-41c3-8862-53dafecd40f1/frames/kf_06.jpg"
+    }
+  ],
+  "suggestions": [
+    {
+      "priority": "high",
+      "fish": [
+        "Fish_1"
+      ],
+      "behaviour": "Goldfish gasping near the surface",
+      "cause": "Low oxygen, high ammonia or warm water",
+      "action": "Turn on the air pump or increase aeration; check water temperature; test for ammonia.",
+      "source": "docs/REFERENCES.md#oxygen",
+      "low_confidence": false
+    },
+    {
+      "priority": "medium",
+      "fish": [
+        "Fish_1"
+      ],
+      "behaviour": "Erratic swimming or hitting the glass",
+      "cause": "Poor water quality, sudden disturbance or stress",
+      "action": "Test water parameters, reduce disturbance around the tank, and observe again in an hour.",
+      "source": "docs/REFERENCES.md#water-quality",
+      "low_confidence": false
+    },
+    {
+      "priority": "medium",
+      "fish": [
+        "Fish_1"
+      ],
+      "behaviour": "Fish staying alone",
+      "cause": "Stress or early infection",
+      "action": "Observe Fish_1 for 24 hours; look for spots, clamped fins or rubbing; move to a quarantine container if signs appear.",
+      "source": "docs/REFERENCES.md#disease",
+      "low_confidence": false
+    }
+  ],
+  "warnings": [],
+  "reliability": {
+    "level": "high",
+    "score": 100,
+    "reasons": [],
+    "tips": [],
+    "metrics": {
+      "brightness": 104.0,
+      "contrast": 22.8,
+      "sharpness": 104.8,
+      "shake_px": 0.11,
+      "coverage_pct": 100.0,
+      "fish_expected": 3,
+      "fish_tracked": 3,
+      "fish_median_px": 78.0,
+      "fps": 15.0,
+      "width": 640,
+      "height": 360,
+      "glare_frac": 0.0,
+      "bubble_rate": 0.0,
+      "surface_band_frac": 0.17659
+    }
+  },
+  "detector_validation": {
+    "validated_for_footage": false,
+    "status": "not_validated",
+    "message": "Detector has not completed independent end-to-end validation for this footage type",
+    "score_label": "Indicative score"
+  },
+  "detection": {
+    "frames_total": 300,
+    "frames_processed": 150,
+    "frames_with_detections_pct": 100.0,
+    "id_switch_estimate": 0,
+    "preprocess": {
+      "enabled": true,
+      "frames_sampled": 150,
+      "glare_frac": 0.0,
+      "bubble_rate": 0.0,
+      "surface_band_frac": 0.17659,
+      "glare_heavy_fraction": 0.0,
+      "strong_glare": false,
+      "steps_fired": {
+        "colour_cast": 150,
+        "flicker": 0,
+        "glare": 0,
+        "surface_band": 149
+      }
+    },
+    "plausibility": {
+      "assessed": true,
+      "implausible": false,
+      "tracks_checked": 3,
+      "implausible_tracks": []
+    }
+  },
+  "annotated_video_url": "/api/v1/results/6525485f-f26e-41c3-8862-53dafecd40f1/video",
+  "annotated_video_alt_url": null,
+  "disclaimer": "Behavioural indicator to support caretaker decisions; not a diagnosis."
+}

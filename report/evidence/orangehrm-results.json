@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-16",
+  "target": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+  "cases": [
+    {
+      "id": "HR-01",
+      "scenario": "Open login page",
+      "status": "PASS",
+      "observed": "Login form rendered"
+    },
+    {
+      "id": "HR-02",
+      "scenario": "Password masking",
+      "status": "PASS",
+      "observed": "Password field has type=password"
+    },
+    {
+      "id": "HR-03",
+      "scenario": "Empty form validation",
+      "status": "PASS",
+      "observed": "Required validation visible"
+    },
+    {
+      "id": "HR-04",
+      "scenario": "Invalid credentials rejection",
+      "status": "PASS",
+      "observed": "Invalid credentials message visible"
+    },
+    {
+      "id": "HR-05",
+      "scenario": "Valid published demo login",
+      "status": "PASS",
+      "observed": "Dashboard heading rendered"
+    },
+    {
+      "id": "HR-06",
+      "scenario": "Logout and protected URL",
+      "status": "PASS",
+      "observed": "Logged out; protected URL redirected to login"
+    }
+  ]
+}

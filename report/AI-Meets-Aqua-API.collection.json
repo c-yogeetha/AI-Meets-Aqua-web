@@ -1,0 +1,125 @@
+{
+  "info": {
+    "name": "AI Meets Aqua — Application API Tests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "API-01 GET health",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/api/v1/health"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200',()=>pm.response.to.have.status(200));",
+              "pm.test('Health status ok',()=>pm.expect(pm.response.json().status).to.eql('ok'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-02 GET system status",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/api/v1/system/status"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200',()=>pm.response.to.have.status(200));",
+              "pm.test('Baseline analyzer active',()=>pm.expect(pm.response.json().mode).to.eql('baseline'));",
+              "pm.test('Unvalidated ONNX remains ineligible',()=>pm.expect(pm.response.json().onnx_eligible).to.eql(false));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-03 GET scoring configuration",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/api/v1/config/scoring"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200',()=>pm.response.to.have.status(200));",
+              "pm.test('Scoring threshold is declared',()=>pm.expect(pm.response.json().threshold).to.be.a('number'));",
+              "pm.test('Rules configuration exists',()=>pm.expect(pm.response.json().rules).to.be.an('object'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-04 GET overview",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/api/v1/overview"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200',()=>pm.response.to.have.status(200));",
+              "pm.test('Overview is JSON object',()=>pm.expect(pm.response.json()).to.be.an('object'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-05 GET OpenAPI schema",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/api/openapi.json"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200',()=>pm.response.to.have.status(200));",
+              "pm.test('OpenAPI 3.1 schema',()=>pm.expect(pm.response.json().openapi).to.eql('3.1.0'));",
+              "pm.test('Video upload endpoint is documented',()=>pm.expect(pm.response.json().paths).to.have.property('/api/v1/videos'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-06 GET missing job (negative case)",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/api/v1/jobs/stqa-nonexistent-job"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Missing job returns 404',()=>pm.response.to.have.status(404));",
+              "pm.test('Structured error envelope',()=>pm.expect(pm.response.json()).to.have.property('error'));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
