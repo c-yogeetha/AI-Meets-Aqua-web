@@ -222,7 +222,27 @@ def cover_line(text,size,bold=False,before=0,after=3):
 
 p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER
 p.paragraph_format.space_before=Pt(10); p.paragraph_format.space_after=Pt(16)
-p.add_run().add_picture(str(OUT/'atria-header.jpg'),width=Inches(6.9))
+# Atria / Silver Jubilee masthead following the reference hierarchy.
+t=doc.add_table(rows=1,cols=2); t.alignment=WD_TABLE_ALIGNMENT.CENTER
+t.columns[0].width=Inches(4.75); t.columns[1].width=Inches(2.05)
+tpr=t._tbl.tblPr; borders=OxmlElement('w:tblBorders')
+for edge in ('top','left','bottom','right','insideH','insideV'):
+    b=OxmlElement('w:'+edge); b.set(qn('w:val'),'nil'); borders.append(b)
+tpr.append(borders)
+left=t.cell(0,0); right=t.cell(0,1)
+p=left.paragraphs[0]; p.alignment=WD_ALIGN_PARAGRAPH.LEFT; p.paragraph_format.space_after=Pt(0)
+r=p.add_run('ATRIA'); r.bold=True; r.font.name='Arial'; r.font.size=Pt(26); r.font.color.rgb=RGBColor.from_string('9E1B32')
+p=left.add_paragraph(); p.paragraph_format.space_after=Pt(0)
+r=p.add_run('INSTITUTE OF TECHNOLOGY'); r.bold=True; r.font.name='Arial'; r.font.size=Pt(11); r.font.color.rgb=RGBColor.from_string('9E1B32')
+p=left.add_paragraph(); p.paragraph_format.space_after=Pt(0)
+r=p.add_run('(AN AUTONOMOUS INSTITUTION) | BENGALURU | ESTD. 2000'); r.font.name='Arial'; r.font.size=Pt(7); r.font.color.rgb=RGBColor.from_string('555555')
+p=right.paragraphs[0]; p.alignment=WD_ALIGN_PARAGRAPH.RIGHT; p.paragraph_format.space_after=Pt(0)
+r=p.add_run('25'); r.bold=True; r.font.name='Arial'; r.font.size=Pt(27); r.font.color.rgb=RGBColor.from_string('9E1B32')
+p=right.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.RIGHT; p.paragraph_format.space_after=Pt(0)
+r=p.add_run('SILVER JUBILEE'); r.bold=True; r.font.name='Arial'; r.font.size=Pt(9); r.font.color.rgb=RGBColor.from_string('9E1B32')
+p=right.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.RIGHT; p.paragraph_format.space_after=Pt(0)
+r=p.add_run('2000–2025'); r.font.name='Arial'; r.font.size=Pt(8); r.font.color.rgb=RGBColor.from_string('555555')
+
 cover_line('ACTIVITY REPORT FOR SOFTWARE TESTING AND',18,True,0,1)
 cover_line('QUALITY ASSURANCE (BSTQB515)',18,True,0,16)
 cover_line('On',15,True,0,14)
@@ -477,14 +497,6 @@ page_title('Appendix D','AI Meets Aqua Application Interface Evidence','Original
 picture(E/'project-ui-contact.jpg',6.7)
 caption('Figure D1. Landing page, architecture/workflow explanation, behavioural-science page, validation page, video-analysis input, and application views.')
 small_note('The page checks returned HTTP 200 for the landing, how-it-works, science, validation, analyse, history and insights routes. The Playwright browser capture recorded no page-level JavaScript errors.')
-doc.add_page_break()
-
-# ---------- Page 16: final photograph ----------
-page_title('Appendix E','Faculty Interaction / Project Discussion')
-para('Student-supplied photograph from Atria Institute of Technology, Bengaluru. The original GPS Map Camera overlay in the photograph records Monday, 30 November 2026 at 09:19 AM (GMT+05:30). The image is included as the final-page evidence supplied by the student.')
-picture(E/'faculty-presentation.jpg',6.75)
-caption('Figure E1. Student-supplied photograph at Atria Institute of Technology, Bengaluru. Original camera location/date overlay retained.')
-para('End of report.',align=WD_ALIGN_PARAGRAPH.CENTER)
 
 # Set document properties
 doc.core_properties.title='AI Meets Aqua - STQA Activity Report'
@@ -493,4 +505,4 @@ doc.core_properties.author='C Yogeetha'
 doc.core_properties.keywords='AI Meets Aqua, fish behaviour tracking, STQA, Atria Institute of Technology'
 doc.save(DOCX)
 print('DOCX_CREATED',DOCX,DOCX.stat().st_size)
-print('PAGES_WITH_MANUAL_BREAKS',16)
+print('PAGES_WITH_MANUAL_BREAKS',15)
