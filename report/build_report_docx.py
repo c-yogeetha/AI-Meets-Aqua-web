@@ -272,6 +272,11 @@ sec2.top_margin=Inches(.72); sec2.bottom_margin=Inches(.78); sec2.left_margin=In
 sec2.header_distance=Inches(.28); sec2.footer_distance=Inches(.34)
 sec2.different_first_page_header_footer=False
 sec2.header.is_linked_to_previous=False; sec2.footer.is_linked_to_previous=False
+# Apply a single consistent page frame to every body page; the cover is framed in the PDF export.
+body_borders=OxmlElement('w:pgBorders'); body_borders.set(qn('w:offsetFrom'),'page')
+for edge in ('top','left','bottom','right'):
+    el=OxmlElement('w:'+edge); el.set(qn('w:val'),'single'); el.set(qn('w:sz'),'7'); el.set(qn('w:space'),'16'); el.set(qn('w:color'),'777777'); body_borders.append(el)
+sec2._sectPr.append(body_borders)
 header=sec2.header
 ht=header.add_table(rows=1,cols=2,width=Inches(6.9)); ht.alignment=WD_TABLE_ALIGNMENT.CENTER
 ht.columns[0].width=Inches(3.7); ht.columns[1].width=Inches(3.2)
@@ -280,8 +285,8 @@ p=ht.cell(0,0).paragraphs[0]; p.paragraph_format.space_after=Pt(2); r=p.add_run(
 p=ht.cell(0,1).paragraphs[0]; p.alignment=WD_ALIGN_PARAGRAPH.RIGHT; p.paragraph_format.space_after=Pt(2); r=p.add_run('STQA  |  BSTQB515  |  2026-27'); r.font.size=Pt(8); r.font.color.rgb=RGBColor.from_string(GREY)
 footer=sec2.footer.paragraphs[0]; footer.alignment=WD_ALIGN_PARAGRAPH.CENTER
 footer.paragraph_format.space_before=Pt(2); footer.paragraph_format.space_after=Pt(0)
-r=footer.add_run('C Yogeetha  |  1AT24CS045   |   Atria Institute of Technology     |     Page ')
-r.font.size=Pt(8); r.font.color.rgb=RGBColor.from_string(GREY); field(footer,'PAGE')
+r=footer.add_run('C Yogeetha  |  1AT24CS045   |   Atria Institute of Technology')
+r.font.size=Pt(8); r.font.color.rgb=RGBColor.from_string(GREY)
 
 # ---------- Page 2: abstract and navigation ----------
 page_title('Report overview','Abstract and Course Alignment')
@@ -498,6 +503,12 @@ page_title('Appendix D','AI Meets Aqua Application Interface Evidence','Original
 picture(E/'project-ui-contact.jpg',6.7)
 caption('Figure D1. Landing page, architecture/workflow explanation, behavioural-science page, validation page, video-analysis input, and application views.')
 small_note('The page checks returned HTTP 200 for the landing, how-it-works, science, validation, analyse, history and insights routes. The Playwright browser capture recorded no page-level JavaScript errors.')
+
+# ---------- Page 16: faculty interaction photo ----------
+doc.add_page_break()
+page_title('Appendix E','Faculty Interaction','Photograph recorded during the project discussion at Atria Institute of Technology.')
+picture(E/'faculty-presentation.jpg',6.6)
+caption('Figure E1. Faculty interaction during the AI Meets Aqua project review.')
 
 # Set document properties
 doc.core_properties.title='AI Meets Aqua - STQA Activity Report'

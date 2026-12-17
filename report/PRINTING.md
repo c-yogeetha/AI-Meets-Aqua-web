@@ -1,9 +1,5 @@
 # AI Meets Aqua - STQA activity report
 
-The final deliverable is `AI_Meets_Aqua_STQA_Activity_Report.pdf` (16 A4 pages, one file).
+Print `AI_Meets_Aqua_STQA_Activity_Report.pdf` as a single 16-page A4 document.
 
-- Page 1: Atria Institute / Silver Jubilee cover following the supplied reference layout.
-- Pages 2-15: activity report and embedded test evidence (OrangeHRM browser captures, AI baseline output, fish key frames, Newman API run and application screenshots). Each body page is fixed to one A4 page with its footer and page number on that same page.
-- Page 16: faculty interaction photograph appendix.
-
-Do not append any separate cover or photo PDF. Print this single file as-is.
+The final PDF is assembled from the corrected 15-page report layout plus the faculty-interaction appendix. It uses one footer line per page and a consistent thin border on every page. The first page follows the supplied Atria reference layout and carries C Yogeetha / 1AT24CS045.
