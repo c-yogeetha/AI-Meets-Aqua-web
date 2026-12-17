@@ -1,12 +1,9 @@
-# AI Meets Aqua - STQA report printing
+# AI Meets Aqua - STQA activity report
 
-The main report is 15 pages and contains the test evidence pages:
+The final deliverable is `AI_Meets_Aqua_STQA_Activity_Report.pdf` (16 A4 pages, one file).
 
-- Appendix A: OrangeHRM browser captures (six cases)
-- Appendix B: AI baseline analysis and fish-tracking key frames
-- Appendix C: Newman API execution summary
-- Appendix D: AI Meets Aqua application interface captures
+- Page 1: Atria Institute / Silver Jubilee cover following the supplied reference layout.
+- Pages 2-15: activity report and embedded test evidence (OrangeHRM browser captures, AI baseline output, fish key frames, Newman API run and application screenshots). Each body page is fixed to one A4 page with its footer and page number on that same page.
+- Page 16: faculty interaction photograph appendix.
 
-Append the separately supplied `AI_Meets_Aqua_Faculty_Photo_Final_Page.pdf` as page 16. It uses the student's original 2048 x 1536 photograph with the camera/location overlay retained. Do not use the old thumbnail in `report/evidence/faculty-presentation.jpg`.
-
-The report distinguishes the successful dataset-preparation run from model training; no trained-model accuracy is claimed.
+Do not append any separate cover or photo PDF. Print this single file as-is.

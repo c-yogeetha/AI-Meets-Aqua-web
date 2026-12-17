@@ -289,16 +289,17 @@ para('This report records four Software Testing and Quality Assurance activities
 para('AI Meets Aqua accepts aquarium video and applies a classical computer-vision baseline to detect and track fish, extract movement and position indicators, and calculate a configurable behavioural score. The score is an indicative software output; it is not clinically validated and must not be interpreted as a veterinary diagnosis. The learned ONNX detector is not currently eligible in the application because a validated model artifact and independent goldfish hold-out evaluation are not yet available.')
 heading('Report contents',2)
 table(['Section','Topic','Page'],[
-('1','HRMS page testing - OrangeHRM public demo','3-5'),
-('2','AI testing - AI Meets Aqua baseline video analysis','6-8'),
-('3','API testing - application REST API with Newman','9-10'),
-('4','Module 4 seminar - SQA architecture and life cycle','11-12'),
-('5','Conclusion and references','13'),
-('Appendix A','HRMS browser screenshots','4-5'),
-('Appendix B','AI analysis and fish key-frame evidence','7-8'),
-('Appendix C','Newman API execution and application interface','10, 14'),
-('Appendix D','Faculty interaction photograph','15')
-],widths=[.8,4.9,1.2],font_size=8)
+('1','HRMS page testing - OrangeHRM public demo','3'),
+('2','AI testing - AI Meets Aqua baseline video analysis','7'),
+('3','API testing - application REST API with Newman','10'),
+('4','Module 4 seminar - SQA architecture and life cycle','12-13'),
+('5','Conclusion and references','14'),
+('Appendix A','HRMS browser screenshots','4-6'),
+('Appendix B','AI analysis and fish key-frame evidence','8-9'),
+('Appendix C','Newman API execution evidence','11'),
+('Appendix D','AI Meets Aqua application interface captures','15'),
+('Appendix E','Faculty interaction photograph','16')
+],widths=[.8,4.9,1.2],font_size=7.6)
 heading('Course outcome alignment',2)
 table(['Outcome','Application in this report'],[
 ('CO2','Black-box and white-box test design, expected results, negative cases, API assertions and evidence-based status reporting.'),
