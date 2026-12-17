@@ -1,0 +1,99 @@
+{
+  "tank": {
+    "name": "STQA Browser Evidence Tank",
+    "volume_l": 120,
+    "goldfish_count": 3,
+    "water_temp_c": 24,
+    "id": "30f1d436-7c3b-4cca-91dc-0162dc25b2ba",
+    "created_at": "2026-12-16T15:41:01Z"
+  },
+  "upload": {
+    "job_id": "b7658763-9672-4af1-bb72-be7c65c78428",
+    "video_id": "1600cde1-f36d-4e59-afe8-398131654683"
+  },
+  "job": {
+    "id": "b7658763-9672-4af1-bb72-be7c65c78428",
+    "video_id": "1600cde1-f36d-4e59-afe8-398131654683",
+    "tank_id": "30f1d436-7c3b-4cca-91dc-0162dc25b2ba",
+    "status": "done",
+    "stage": "done",
+    "progress": 100,
+    "queue_position": 0,
+    "error": null,
+    "analyzer": "baseline",
+    "created_at": "2026-12-16T15:41:01Z",
+    "started_at": "2026-12-16T15:41:01Z",
+    "finished_at": "2026-12-16T15:41:04Z"
+  },
+  "cookiesForHost": [
+    {
+      "name": "matsya_oid",
+      "domain": "127.0.0.1"
+    }
+  ],
+  "result": {
+    "mode": "baseline",
+    "tank_score": 45,
+    "level": "Moderate",
+    "analysis_time_s": 3.17,
+    "fish": [
+      {
+        "id": "Fish_1",
+        "score": 45,
+        "flags": [
+          "erratic_swimming",
+          "isolation",
+          "surface_gasping"
+        ],
+        "confidence": 1
+      },
+      {
+        "id": "Fish_2",
+        "score": 0,
+        "flags": [],
+        "confidence": 0.91
+      },
+      {
+        "id": "Fish_3",
+        "score": 0,
+        "flags": [],
+        "confidence": 0.78
+      }
+    ],
+    "detector_validation": {
+      "validated_for_footage": false,
+      "status": "not_validated",
+      "message": "Detector has not completed independent end-to-end validation for this footage type",
+      "score_label": "Indicative score"
+    },
+    "video": {
+      "duration_s": 20,
+      "fps": 15,
+      "width": 640,
+      "height": 360,
+      "view": "side"
+    },
+    "reliability": {
+      "level": "high",
+      "score": 100,
+      "reasons": [],
+      "tips": [],
+      "metrics": {
+        "brightness": 104,
+        "contrast": 22.8,
+        "sharpness": 104.8,
+        "shake_px": 0.11,
+        "coverage_pct": 100,
+        "fish_expected": 3,
+        "fish_tracked": 3,
+        "fish_median_px": 78,
+        "fps": 15,
+        "width": 640,
+        "height": 360,
+        "glare_frac": 0,
+        "bubble_rate": 0,
+        "surface_band_frac": 0.17659
+      }
+    }
+  }
+}

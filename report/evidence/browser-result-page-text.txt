@@ -1,0 +1,156 @@
+MATSYA
+v0.9.0
+PLATFORM
+Overview
+Tanks
+Analyse video
+History
+Insights
+Alerts
+Reports
+Settings
+Baseline
+0 queued
+Back to public site
+app
+Analysis Result
+baseline
+Try a sample
+Analyse
+1
+STQA Browser Evidence Tank
+REAL ANALYSIS
+Recorded: 16 Dec 2026, 09:11 pm IST
+•
+Side View
+•
+Job: b7658763
+Download PDF Report
+Detector not validated for this footage type. The score is indicative and should not be treated as a validated measurement.
+HIGH RELIABILITY (100/100)
+45
+MODERATE
+INDICATIVE SCORE
+45 / 100
+MODERATE
+GOLDFISH TRACKED
+3
+STRESSED INDIVIDUALS
+1
+VIDEO DURATION
+20.0s
+RESOLUTION & FPS
+640x360 @ 15fps
+CAMERA ELEVATION
+Side
+ENGINE EXECUTION
+3.2s
+ANNOTATED TRAJECTORY VIDEO
+Boundaries & Trajectories Overlaid
+KEY MOMENTS
+0.0s:
+Fish_1 (Elevated activity)
+(Fish #1)
+2.0s:
+Fish_1 (Elevated activity)
+(Fish #1)
+7.6s:
+Fish_1 (Elevated activity)
+(Fish #1)
+9.6s:
+Fish_1 (Elevated activity)
+(Fish #1)
+11.6s:
+Fish_1 (Elevated activity)
+(Fish #1)
+13.6s:
+Fish_1 (Elevated activity)
+(Fish #1)
+CONTINUOUS STRESS TIMELINE
+Click chart to seek video
+STRESS SCORE PROGRESSION OVER TIME
+Click point to seek
+0s
+5s
+10s
+15s
+0
+30
+65
+100
+playhead
+GOLDFISH BREAKDOWN (3)
+ID & Metric Profiles
+Fish #1
+STRESSED
+45
+DETAILS
+
+Fish_1 spent 100% of the clip near the surface and exhibited 1.57 sharp turns/s and was isolated 92% of the time.
+
+ERRATIC SWIMMING
+ISOLATION
+SURFACE GASPING
+Fish #2
+NORMAL
+0
+DETAILS
+
+Fish_2 exhibited normal swimming patterns with steady speed of 0.68 BL/s.
+
+Fish #3
+NORMAL
+0
+DETAILS
+
+Fish_3 exhibited normal swimming patterns with steady speed of 0.61 BL/s.
+
+CARETAKER ACTION RECOMMENDATIONS
+Deterministic Rule Engine Output
+HIGH PRIORITY
+Done
+OBSERVED BEHAVIOUR
+
+Goldfish gasping near the surface
+
+POSSIBLE CAUSE
+
+Low oxygen, high ammonia or warm water
+
+RECOMMENDED ACTION
+
+Turn on the air pump or increase aeration; check water temperature; test for ammonia.
+
+MEDIUM PRIORITY
+Done
+OBSERVED BEHAVIOUR
+
+Erratic swimming or hitting the glass
+
+POSSIBLE CAUSE
+
+Poor water quality, sudden disturbance or stress
+
+RECOMMENDED ACTION
+
+Test water parameters, reduce disturbance around the tank, and observe again in an hour.
+
+MEDIUM PRIORITY
+Done
+OBSERVED BEHAVIOUR
+
+Fish staying alone
+
+POSSIBLE CAUSE
+
+Stress or early infection
+
+RECOMMENDED ACTION
+
+Observe Fish_1 for 24 hours; look for spots, clamped fins or rubbing; move to a quarantine container if signs appear.
+
+Method note: Stress scores are derived using four classical behavioural cues: surface preference, velocity variance, freezing episodes, and erratic turning. View complete thresholds and formulas on the Science & Scoring Methodology page.
+
+Behavioural indicator to support caretaker decisions; not a diagnosis.
+
+0

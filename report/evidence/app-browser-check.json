@@ -1,0 +1,49 @@
+{
+  "base": "http://127.0.0.1:3000",
+  "checkedAt": "2026-12-16T15:38:59.928Z",
+  "routes": [
+    {
+      "route": "/",
+      "httpStatus": 200,
+      "heading": "Notice what they can't tell you.\nCare sooner.",
+      "screenshot": "app-landing.png"
+    },
+    {
+      "route": "/how-it-works",
+      "httpStatus": 200,
+      "heading": "From Raw Aquarium Video to Actionable Insight",
+      "screenshot": "app-how-it-works.png"
+    },
+    {
+      "route": "/science",
+      "httpStatus": 200,
+      "heading": "Quantifying Aquatic Stress Through Kinematics",
+      "screenshot": "app-science.png"
+    },
+    {
+      "route": "/validation",
+      "httpStatus": 200,
+      "heading": "Empirical Validation & System Limits",
+      "screenshot": "app-validation.png"
+    },
+    {
+      "route": "/app/analyse",
+      "httpStatus": 200,
+      "heading": "Analyse Tank Video",
+      "screenshot": "app-analyse.png"
+    },
+    {
+      "route": "/app/history",
+      "httpStatus": 200,
+      "heading": "Historical Records & Insights",
+      "screenshot": "app-history.png"
+    },
+    {
+      "route": "/app/insights",
+      "httpStatus": 200,
+      "heading": "Fish Stress Index & Insights",
+      "screenshot": "app-insights.png"
+    }
+  ],
+  "pageErrors": []
+}
